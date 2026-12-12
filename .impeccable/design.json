@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T20:31:44+00:00",
+  "title": "Design System: World Wise (worldwisegame.online)",
+  "extensions": {
+    "parentWorld": "D:/Projects/World Wise/docs/DESIGN.md §8 (Visual direction: the Airmail identity)",
+    "colorMeta": {
+      "blotter": {
+        "role": "primary",
+        "displayName": "Blotter Blue",
+        "canonical": "oklch(36.2% 0.146 266.7)",
+        "tonalRamp": [
+          "#010035",
+          "#08146a",
+          "#1f388e",
+          "#3b5ab3",
+          "#5a7dd9",
+          "#7ca1fe",
+          "#b1c8fe",
+          "#e8eefe"
+        ]
+      },
+      "blotter-deep": {
+        "role": "primary",
+        "displayName": "Blotter Deep",
+        "canonical": "oklch(30.2% 0.115 266.7)",
+        "tonalRamp": [
+          "#010035",
+          "#0c1c5c",
+          "#263c7e",
+          "#435da2",
+          "#637fc7",
+          "#84a3ee",
+          "#b1c8ff",
+          "#e7efff"
+        ]
+      },
+      "blotter-glow": {
+        "role": "primary",
+        "displayName": "Blotter Glow",
+        "canonical": "oklch(43.3% 0.158 267.1)",
+        "tonalRamp": [
+          "#020035",
+          "#080e70",
+          "#1d3594",
+          "#3958ba",
+          "#587be0",
+          "#7da1fe",
+          "#b2c8fe",
+          "#e8eefe"
+        ]
+      },
+      "post": {
+        "role": "primary",
+        "displayName": "Postal Red",
+        "canonical": "oklch(55.1% 0.187 28.4)",
+        "tonalRamp": [
+          "#1f0000",
+          "#4d0101",
+          "#800205",
+          "#b31a16",
+          "#dc473b",
+          "#ff7364",
+          "#feb3a8",
+          "#fee9e6"
+        ]
+      },
+      "post-bright": {
+        "role": "primary",
+        "displayName": "Postal Bright",
+        "canonical": "oklch(61.4% 0.191 28.2)",
+        "tonalRamp": [
+          "#1f0000",
+          "#4d0002",
+          "#800205",
+          "#b51414",
+          "#de453a",
+          "#fe7465",
+          "#feb3a9",
+          "#fee9e6"
+        ]
+      },
+      "good": {
+        "role": "secondary",
+        "displayName": "Stamp Green",
+        "canonical": "oklch(47.5% 0.084 167.0)",
+        "tonalRamp": [
+          "#000f08",
+          "#002d1f",
+          "#034f39",
+          "#267057",
+          "#4b9378",
+          "#6eb69a",
+          "#92dbbe",
+          "#c0ffe4"
+        ]
+      },
+      "ultra": {
+        "role": "secondary",
+        "displayName": "Ultramarine",
+        "canonical": "oklch(42.6% 0.167 265.9)",
+        "tonalRamp": [
+          "#010035",
+          "#050a74",
+          "#183499",
+          "#3458be",
+          "#537be5",
+          "#7ba1fe",
+          "#b1c9ff",
+          "#e7effe"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Navy Ink",
+        "canonical": "oklch(28.5% 0.102 267.4)",
+        "tonalRamp": [
+          "#020034",
+          "#0f1e56",
+          "#2a3e78",
+          "#475e9b",
+          "#6780c0",
+          "#89a3e6",
+          "#b2c8ff",
+          "#e8eefe"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "oklch(46.2% 0.055 266.0)",
+        "tonalRamp": [
+          "#030822",
+          "#182440",
+          "#344160",
+          "#526181",
+          "#7382a4",
+          "#95a5c9",
+          "#b8c9ee",
+          "#e7efff"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Airmail Paper",
+        "canonical": "oklch(94.6% 0.008 241.7)",
+        "tonalRamp": [
+          "#080c0e",
+          "#222628",
+          "#3f4346",
+          "#5e6265",
+          "#7e8387",
+          "#a1a6a9",
+          "#c5cace",
+          "#eaeff3"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Writing Sheet",
+        "canonical": "oklch(99.1% 0.005 95.1)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262522",
+          "#43423f",
+          "#62615e",
+          "#83827f",
+          "#a6a5a1",
+          "#cac9c5",
+          "#efeeea"
+        ]
+      },
+      "slip": {
+        "role": "neutral",
+        "displayName": "Stamp Slip",
+        "canonical": "oklch(97.3% 0.008 91.5)",
+        "tonalRamp": [
+          "#0c0b07",
+          "#262521",
+          "#43423d",
+          "#63615c",
+          "#84827d",
+          "#a7a59f",
+          "#cbc9c3",
+          "#f0eee8"
+        ]
+      },
+      "folder": {
+        "role": "neutral",
+        "displayName": "Folder",
+        "canonical": "oklch(95.0% 0.017 88.0)",
+        "tonalRamp": [
+          "#0e0b04",
+          "#28251c",
+          "#464238",
+          "#656157",
+          "#868277",
+          "#a9a599",
+          "#cec9bd",
+          "#f3eee2"
+        ]
+      },
+      "manila": {
+        "role": "neutral",
+        "displayName": "Manila",
+        "canonical": "oklch(81.6% 0.084 84.8)",
+        "tonalRamp": [
+          "#110a00",
+          "#312200",
+          "#553e02",
+          "#775d21",
+          "#9a7e44",
+          "#bda166",
+          "#e3c589",
+          "#ffedc7"
+        ]
+      },
+      "envelope-sealed": {
+        "role": "neutral",
+        "displayName": "Sealed Envelope",
+        "canonical": "oklch(87.6% 0.023 266.9)",
+        "tonalRamp": [
+          "#070b15",
+          "#202531",
+          "#3c424f",
+          "#5b616f",
+          "#7c8291",
+          "#9ea5b4",
+          "#c2c9d9",
+          "#e7eeff"
+        ]
+      },
+      "sea": {
+        "role": "neutral",
+        "displayName": "Atlas Sea",
+        "canonical": "oklch(92.2% 0.014 238.0)",
+        "tonalRamp": [
+          "#060c11",
+          "#1f262b",
+          "#3b4349",
+          "#5a6369",
+          "#7b848a",
+          "#9da7ad",
+          "#c1cbd2",
+          "#e6f0f7"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "oklch(86.7% 0.036 268.3)",
+        "tonalRamp": [
+          "#050a1a",
+          "#1d2437",
+          "#3a4156",
+          "#586176",
+          "#798299",
+          "#9ba5bd",
+          "#bfc9e2",
+          "#e8eefe"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "oklch(80.6% 0.033 264.4)",
+        "tonalRamp": [
+          "#050b19",
+          "#1d2535",
+          "#394254",
+          "#586175",
+          "#788397",
+          "#9ba5bb",
+          "#bec9e0",
+          "#e7efff"
+        ]
+      },
+      "gold": {
+        "role": "tertiary",
+        "displayName": "Gold Seal",
+        "canonical": "oklch(76.6% 0.145 79.8)",
+        "tonalRamp": [
+          "#120900",
+          "#332100",
+          "#573c03",
+          "#7f5903",
+          "#a97804",
+          "#d49916",
+          "#fabd4b",
+          "#ffeccd"
+        ]
+      },
+      "rose": {
+        "role": "tertiary",
+        "displayName": "Rose Tint",
+        "canonical": "oklch(84.9% 0.048 35.9)",
+        "tonalRamp": [
+          "#1b0300",
+          "#391c14",
+          "#593930",
+          "#7a584e",
+          "#9d786e",
+          "#c19b90",
+          "#e7bfb4",
+          "#fee9e3"
+        ]
+      },
+      "ochre": {
+        "role": "tertiary",
+        "displayName": "Ochre Tint",
+        "canonical": "oklch(87.9% 0.078 91.3)",
+        "tonalRamp": [
+          "#100a00",
+          "#2f2400",
+          "#514002",
+          "#725f28",
+          "#948149",
+          "#b7a46b",
+          "#dcc88e",
+          "#ffeebc"
+        ]
+      },
+      "sage": {
+        "role": "tertiary",
+        "displayName": "Sage Tint",
+        "canonical": "oklch(85.3% 0.054 127.2)",
+        "tonalRamp": [
+          "#070e00",
+          "#1e2a0a",
+          "#3a4727",
+          "#596745",
+          "#798966",
+          "#9cac87",
+          "#bfd0aa",
+          "#e4f6cf"
+        ]
+      },
+      "sky": {
+        "role": "tertiary",
+        "displayName": "Sky Tint",
+        "canonical": "oklch(84.5% 0.040 249.5)",
+        "tonalRamp": [
+          "#000c1b",
+          "#152638",
+          "#314457",
+          "#506377",
+          "#70859a",
+          "#92a8be",
+          "#b6cce3",
+          "#e3f0fe"
+        ]
+      },
+      "pin-near": {
+        "role": "tertiary",
+        "displayName": "Pin: Neighbour",
+        "canonical": "oklch(58.3% 0.195 28.7)",
+        "tonalRamp": [
+          "#1f0000",
+          "#4d0001",
+          "#810103",
+          "#b6100e",
+          "#df4337",
+          "#ff7464",
+          "#ffb3a8",
+          "#ffe9e5"
+        ]
+      },
+      "pin-mid": {
+        "role": "tertiary",
+        "displayName": "Pin: Same Region",
+        "canonical": "oklch(72.9% 0.155 65.4)",
+        "tonalRamp": [
+          "#150800",
+          "#381e00",
+          "#603700",
+          "#8a5204",
+          "#b86f04",
+          "#e68e1b",
+          "#feb972",
+          "#ffebd8"
+        ]
+      },
+      "pin-far": {
+        "role": "tertiary",
+        "displayName": "Pin: Far Away",
+        "canonical": "oklch(55.3% 0.164 258.8)",
+        "tonalRamp": [
+          "#000924",
+          "#002155",
+          "#003c8d",
+          "#1c5cbc",
+          "#4080e2",
+          "#6ca5fe",
+          "#a9cbff",
+          "#e5efff"
+        ]
+      },
+      "phone-bezel": {
+        "role": "neutral",
+        "displayName": "Phone Bezel",
+        "canonical": "oklch(19.9% 0.066 270.3)",
+        "tonalRamp": [
+          "#040626",
+          "#192245",
+          "#354065",
+          "#535f87",
+          "#7381aa",
+          "#95a4cf",
+          "#b9c8f5",
+          "#e9eefe"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Case-sheet H1 and Read-page H1s; 4.5rem fixed beside the board at 64rem+."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2s, the verdict, the letter close."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Ticket and tag names, doc-sheet H2s, score and count numerals."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; doc text capped at 68ch."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Section introductions, 52ch max."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Everything tapped: buttons, suspects, nav, summaries."
+      },
+      "evidence": {
+        "displayName": "Evidence (typewriter)",
+        "purpose": "Status line, captions, file lines, ticket lines, stamp sublines, meta, map legend."
+      }
+    },
+    "shadows": [
+      {
+        "name": "slip",
+        "value": "3px 4px 0 rgba(20, 36, 92, 0.2)",
+        "purpose": "Thin loose paper on paper; drop-shadow on perforated and notched shapes."
+      },
+      {
+        "name": "sheet",
+        "value": "6px 7px 0 rgba(20, 36, 92, 0.16)",
+        "purpose": "Large sheets on the paper desk: envelope band, letter, doc sheet."
+      },
+      {
+        "name": "desk",
+        "value": "8px 10px 0 rgba(6, 12, 40, 0.38)",
+        "purpose": "Objects on the blotter: case sheet, board, postcard, phones."
+      },
+      {
+        "name": "chip",
+        "value": "2px 3px 0 rgba(6, 12, 40, 0.35)",
+        "purpose": "Suspect chips on the blotter."
+      },
+      {
+        "name": "envelope",
+        "value": "2px 3px 0 rgba(20, 36, 92, 0.25)",
+        "purpose": "Sealed exhibits inside the board."
+      },
+      {
+        "name": "button-post",
+        "value": "3px 4px 0 rgba(20, 36, 92, 0.3)",
+        "purpose": "Red button at rest; 1px 2px 0 when pressed."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All arrivals: deal, pin drop, lift, postcard, presses."
+      },
+      {
+        "name": "stamp-spring",
+        "value": "cubic-bezier(0.2, 1.6, 0.4, 1)",
+        "purpose": "Stamp slam, 0.42s, scale 2.3 to 1 with rotation."
+      },
+      {
+        "name": "exhibit-deal",
+        "value": "0.5s",
+        "purpose": "Newly opened exhibit drops in."
+      },
+      {
+        "name": "pin-drop",
+        "value": "0.42s",
+        "purpose": "Wrong-guess pin falls onto the map."
+      },
+      {
+        "name": "score-bump",
+        "value": "0.45s",
+        "purpose": "Postage-stamp score scales 1.3 to 1 on change."
+      },
+      {
+        "name": "map-flight",
+        "value": "1100ms cubic ease-out",
+        "purpose": "Map flies to the answer on solve."
+      },
+      {
+        "name": "postcard",
+        "value": "0.7s after 1300ms",
+        "purpose": "Postcard drops onto the desk after the solve."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "prefers-reduced-motion cuts animation, map flight and smooth scroll."
+      }
+    ],
+    "sound": [
+      {
+        "name": "tap",
+        "purpose": "Pencil tap: choosing a suspect."
+      },
+      {
+        "name": "paper",
+        "purpose": "Sheet sliding: opening an exhibit, the postcard arriving."
+      },
+      {
+        "name": "stamp",
+        "purpose": "Rubber-stamp thump: NOT."
+      },
+      {
+        "name": "solved",
+        "purpose": "Thump plus counter bell: SOLVED."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone-strip",
+        "value": "40rem",
+        "purpose": "Below: exhibits swipe strip; at/above: dock goes two columns."
+      },
+      {
+        "name": "nav-full",
+        "value": "48rem",
+        "purpose": "Below: header keeps Press and Support only."
+      },
+      {
+        "name": "desk-split",
+        "value": "64rem",
+        "purpose": "At/above: case sheet beside the board."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Post Button",
+      "kind": "button",
+      "refersTo": "button-post",
+      "description": "The one red 'do this now' button (Guess); presses into its shadow.",
+      "html": "<button class=\"ds-btn-post\">Guess Japan</button> <button class=\"ds-btn-post\" disabled>Pick a suspect</button>",
+      "css": ".ds-btn-post{display:inline-flex;align-items:center;justify-content:center;border:0;background:#c8332a;color:#f8f6f0;font:700 1.0625rem/1 'Atkinson Hyperlegible',system-ui,sans-serif;padding:.95rem 1.3rem;min-height:3.1rem;border-radius:0;box-shadow:3px 4px 0 rgba(20,36,92,.3);cursor:pointer;transition:transform .12s cubic-bezier(.16,1,.3,1),box-shadow .12s cubic-bezier(.16,1,.3,1)}.ds-btn-post:active{transform:translate(2px,2px);box-shadow:1px 2px 0 rgba(20,36,92,.3)}.ds-btn-post:focus-visible{outline:3px solid #ead69c;outline-offset:3px}.ds-btn-post:disabled{background:#1b3389;box-shadow:inset 0 0 0 2px #c9d3ec;cursor:default}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Secondary action as a 2px ink outline ('Play it again').",
+      "html": "<button class=\"ds-btn-ink\">Play it again</button>",
+      "css": ".ds-btn-ink{display:inline-flex;align-items:center;border:2px solid currentColor;background:none;color:#14245c;font:700 1rem/1 'Atkinson Hyperlegible',system-ui,sans-serif;padding:.8rem 1.1rem;min-height:2.9rem;border-radius:0;cursor:pointer;transition:transform .12s}.ds-btn-ink:active{transform:translateY(1px)}.ds-btn-ink:focus-visible{outline:3px solid #c8332a;outline-offset:3px}"
+    },
+    {
+      "name": "Suspect Chips",
+      "kind": "chip",
+      "refersTo": "suspect-chip",
+      "description": "Suspects on the blotter: default, selected (inked, red dot), missed (hollow, struck through).",
+      "html": "<div class=\"ds-desk\"><button class=\"ds-suspect\">Italy</button><button class=\"ds-suspect\" aria-pressed=\"true\">Japan</button><button class=\"ds-suspect ds-missed\" disabled>China</button></div>",
+      "css": ".ds-desk{background:#1b3389;padding:1rem;display:flex;flex-wrap:wrap;gap:.45rem}.ds-suspect{border:0;background:#fdfcf8;color:#14245c;padding:.6rem .8rem;font:700 1rem/1.2 'Atkinson Hyperlegible',system-ui,sans-serif;border-radius:0;box-shadow:2px 3px 0 rgba(6,12,40,.35);display:inline-flex;align-items:center;gap:.45rem;min-height:2.75rem;cursor:pointer;transition:transform .12s}.ds-suspect:active{transform:translateY(1px)}.ds-suspect:focus-visible{outline:3px solid #ead69c;outline-offset:3px}.ds-suspect[aria-pressed='true']{background:#14245c;color:#fdfcf8;box-shadow:0 0 0 2px #fdfcf8}.ds-suspect[aria-pressed='true']::before{content:'';width:.6rem;height:.6rem;border-radius:50%;background:#e0473c}.ds-missed{background:transparent;color:#c9d3ec;box-shadow:inset 0 0 0 1.5px rgba(201,211,236,.45);text-decoration:line-through 2px #e0473c;cursor:not-allowed}"
+    },
+    {
+      "name": "Coming Soon Slip",
+      "kind": "custom",
+      "refersTo": "coming-soon-slip",
+      "description": "Paid-postage slip standing in for the store badge until a real Google Play listing exists. Never linked.",
+      "html": "<p class=\"ds-soon\"><b>Coming soon to Google&nbsp;Play</b><span>Free on Android · iPhone later</span></p>",
+      "css": ".ds-soon{display:inline-grid;grid-template-columns:auto 1fr;align-items:center;gap:.15rem .85rem;margin:0;background:#f8f6f0;color:#14245c;padding:.7rem 1.1rem .75rem .8rem;box-shadow:3px 4px 0 rgba(20,36,92,.2)}.ds-soon::before{content:'';grid-row:span 2;width:2.6rem;height:2.6rem;border-radius:50%;background:repeating-linear-gradient(-45deg,#c8332a 0 9px,#f8f6f0 9px 14px,#2343a8 14px 23px,#f8f6f0 23px 28px)}.ds-soon b{font:800 1.45rem/.95 'Big Shoulders Display','Arial Narrow',sans-serif}.ds-soon span{font:700 .8rem/1.2 'Courier Prime','Courier New',monospace;color:#4a5878}"
+    },
+    {
+      "name": "Exhibit Envelopes",
+      "kind": "custom",
+      "refersTo": "envelope-sealed",
+      "description": "Sealed exhibit slots on the case board; the next one to open turns manila and shows its cost.",
+      "html": "<div class=\"ds-board\"><button class=\"ds-env ds-next\"><span>Open<small>−2 pts</small></span></button><button class=\"ds-env\" disabled><span>?</span></button></div>",
+      "css": ".ds-board{background:#f3eee2;border:1px solid #14245c;padding:.55rem;display:grid;grid-template-columns:repeat(2,9rem);gap:.55rem}.ds-env{position:relative;aspect-ratio:16/10;border:0;border-radius:0;background:#cfd6e6;box-shadow:2px 3px 0 rgba(20,36,92,.25);color:#14245c;font:800 1.05rem/1 'Big Shoulders Display','Arial Narrow',sans-serif;display:grid;place-items:center;cursor:pointer}.ds-env::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom right,transparent 49%,rgba(20,36,92,.3) 50%,transparent 51%) left/50% 60% no-repeat,linear-gradient(to bottom left,transparent 49%,rgba(20,36,92,.3) 50%,transparent 51%) right/50% 60% no-repeat}.ds-env span{position:relative;display:grid;justify-items:center;gap:.15rem}.ds-env small{font:700 .65rem/1 'Courier Prime',monospace}.ds-next{background:#dcbf83}.ds-next:hover{background:#e6cd96}.ds-env:focus-visible{outline:3px solid #c8332a;outline-offset:3px}.ds-env:disabled{cursor:default}"
+    },
+    {
+      "name": "Stamp Slam",
+      "kind": "custom",
+      "refersTo": "stamp-slam",
+      "description": "Rubber stamps: NOT in postal red on a wrong guess, SOLVED in stamp green on the answer.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-stamp\" style=\"color:#c8332a;rotate:-11deg\">Not China<small>SAME REGION</small></span><span class=\"ds-stamp\" style=\"color:#1f6b52;rotate:-8deg\">Solved<small>5 EXHIBITS · 2 GUESSES</small></span></div>",
+      "css": ".ds-row{display:flex;gap:2rem;padding:1.5rem;background:#f3eee2}.ds-stamp{display:inline-block;text-align:center;font:800 2.4rem/.95 'Big Shoulders Display','Arial Narrow',sans-serif;text-transform:uppercase;border:3px solid currentColor;outline:1px solid currentColor;outline-offset:2px;padding:.2rem .7rem .3rem;background:rgba(253,252,248,.55);animation:ds-slam .42s cubic-bezier(.2,1.6,.4,1) both}.ds-stamp small{display:block;font:700 .7rem/1.3 'Courier Prime',monospace;letter-spacing:.16em;white-space:nowrap}@keyframes ds-slam{from{transform:scale(2.3) rotate(-26deg);opacity:0}}@media (prefers-reduced-motion:reduce){.ds-stamp{animation:none}}"
+    },
+    {
+      "name": "Postage-Stamp Score",
+      "kind": "custom",
+      "refersTo": "postage-score",
+      "description": "What the case is worth: a perforated red postage stamp, tilted, bumping on every step down.",
+      "html": "<div class=\"ds-perf\"><div><b>10</b><small>PTS</small></div></div>",
+      "css": ".ds-perf{display:inline-block;rotate:3deg;padding:3px;background:radial-gradient(circle at center,transparent 1.8px,#f8f6f0 2.2px) -2.5px -2.5px/5px 5px;filter:drop-shadow(3px 4px 0 rgba(20,36,92,.2))}.ds-perf>div{width:3.6rem;height:4rem;background:#c8332a;color:#f8f6f0;display:grid;place-content:center;text-align:center;line-height:1}.ds-perf b{font:800 2rem/.9 'Big Shoulders Display',sans-serif;font-variant-numeric:tabular-nums;display:block}.ds-perf small{font:700 .7rem/1 'Courier Prime',monospace}"
+    },
+    {
+      "name": "Railway Ticket",
+      "kind": "card",
+      "refersTo": "railway-ticket",
+      "description": "A Places mode as a notched railway ticket in a hand tint.",
+      "html": "<div class=\"ds-ticket\"><div><h3>Capitals</h3><p class=\"ds-line\">Country or capital</p><p>Ten tickets, each a country or a capital city. Pick the other half.</p><p class=\"ds-stub\">PLACES · 10 PTS</p></div></div>",
+      "css": ".ds-ticket{width:17rem;filter:drop-shadow(3px 4px 0 rgba(20,36,92,.2));rotate:-.8deg;color:#14245c}.ds-ticket>div{background:#c5d6b0;padding:.85rem 1.3rem .7rem;-webkit-mask:radial-gradient(circle 8px at 0 50%,#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle 8px at 100% 50%,#0000 97%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 8px at 0 50%,#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle 8px at 100% 50%,#0000 97%,#000) right/51% 100% no-repeat}.ds-ticket h3{font:800 1.9rem/.95 'Big Shoulders Display',sans-serif;margin:.2rem 0 .25rem}.ds-ticket p{margin:0;font:400 .95rem/1.4 'Atkinson Hyperlegible',sans-serif}.ds-ticket .ds-line{font:700 .72rem/1.25 'Courier Prime',monospace;text-transform:uppercase;opacity:.8;margin-bottom:.45rem}.ds-ticket .ds-stub{border-top:1px dashed rgba(20,36,92,.4);margin-top:.7rem;padding-top:.45rem;font:700 .75rem/1 'Courier Prime',monospace}"
+    },
+    {
+      "name": "Luggage Tag",
+      "kind": "card",
+      "refersTo": "luggage-tag",
+      "description": "A Flags mode as a cut-corner luggage tag with a punched hole.",
+      "html": "<div class=\"ds-tag\"><h3>Flag Rush</h3><p>As many flags as you can, against the clock.</p></div>",
+      "css": ".ds-tag{position:relative;width:18rem;background:#c8332a;color:#f8f6f0;padding:.85rem 1rem .85rem 2.1rem;rotate:.6deg;clip-path:polygon(16px 0,100% 0,100% 100%,16px 100%,0 calc(100% - 16px),0 16px)}.ds-tag::before{content:'';position:absolute;left:.65rem;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:#e9eef2;box-shadow:0 0 0 2.5px rgba(255,255,255,.55)}.ds-tag h3{margin:0;font:800 1.5rem/1 'Big Shoulders Display',sans-serif}.ds-tag p{margin:0;font:400 .92rem/1.35 'Atkinson Hyperlegible',sans-serif}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "site-nav",
+      "description": "Wordmark and plain bold links on the blotter; current and hover get a postal-bright underline.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-word\">World Wise</span><a href=\"#\">The game</a><a href=\"#\" aria-current=\"page\">Press</a><a href=\"#\">Support</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:1.35rem;background:#1b3389;color:#f8f6f0;padding:.9rem 1.2rem;font:700 .98rem/1 'Atkinson Hyperlegible',system-ui,sans-serif}.ds-word{font:800 1.65rem/1 'Big Shoulders Display',sans-serif;margin-right:auto}.ds-nav a{color:inherit;text-decoration:none;padding:.35rem 0;border-bottom:2px solid transparent}.ds-nav a:hover,.ds-nav a[aria-current]{border-bottom-color:#e0473c}.ds-nav a:focus-visible{outline:3px solid #ead69c;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Detective's Desk, Open to the Public",
+    "overview": "The site is not a brand built for the web; it is the World Wise game's Airmail identity laid flat on a page. The parent world is specified in the game repo, `D:\\Projects\\World Wise\\docs\\DESIGN.md` §8 (\"Visual direction: the Airmail identity\"): its five rules, palette, type, motifs, map and motion all bind here. This file records only how that world landed on the site, and the site-only parts (the playable case board, the \"Coming soon\" slip, the Read-mode doc sheet). When the two disagree on a shared token, the game wins and this file is updated to match.\n\nEvery surface is a paper object on a desk: a deep blotter-blue desk for the moments that sell (the playable case, the passport band, the page heads), the pale airmail paper desk for the explaining sections, and on top of them sheets, slips, folders, tickets, tags, envelopes and stamps, cut square and lit by one lamp top left. Density is generous on the paper desk and tight on the case board, where eight exhibits, the map and six suspects share one folder.\n\nThe page opens on a real case, not a hero. Proof is only real game material (real screens in phones, the real Japan exhibits, the real postcard); nothing is invented to look busy.",
+    "keyCharacteristics": [
+      "Two desks: blotter blue (persuade, play) and airmail paper (explain, read).",
+      "Paper cut square; only real round objects are round (pin heads, punched holes, postmarks, phone corners).",
+      "Flat, blur-free shadows falling down-right from one light.",
+      "Three voices: stamp lettering for titles and numbers, a plain legible UI face for everything tapped or read, typewriter for evidence.",
+      "Postal red is scarce and means wrong, stamped, or \"do this now\".",
+      "Small hand-placed tilts (-2.5deg to 3deg) on loose paper; never on the board or body text."
+    ],
+    "rules": [
+      {
+        "name": "The Red Means Something Rule",
+        "body": "Postal red marks only wrong, stamped, or the one action to take now (game rule 3). One red button per view.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper Is Never White Rule",
+        "body": "No surface is #fff; the whitest stock is Writing Sheet.",
+        "section": "colors"
+      },
+      {
+        "name": "The Not By Colour Alone Rule",
+        "body": "Right and wrong always carry a word, a strike-through or a stamp as well as a colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Typewriter Is For Evidence Rule",
+        "body": "Courier Prime sets clues, captions, dates and case notes; never a button, a nav item or a heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Stamp Face Is For Titles And Numbers Rule",
+        "body": "Big Shoulders carries headings, counts, prices and rubber-stamp words, and nothing that runs past a line or two.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Lamp Rule",
+        "body": "Shadows have zero blur and fall down-right. Nothing glows, nothing floats on a soft halo.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Grain Rule",
+        "body": "Paper and blotter carry a baked SVG noise tile (`--grain`); rubber stamps carry a baked worn-ink mask (`--worn`), never a live filter.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** treat the game's DESIGN.md §8 as the parent world; change a shared token there first, then here.",
+      "**Do** cut every surface square and give loose paper a flat down-right shadow from the Shadow Vocabulary.",
+      "**Do** keep postal red to the one \"do this now\" button, wrong answers and stamps.",
+      "**Do** use only real game material as proof: real screens in phone frames with caption tags, real exhibits, real postcard.",
+      "**Do** show \"Coming soon to Google Play\" as the postage slip, unlinked, until a real Google Play listing exists; then replace every slip with Google's official badge, unmodified, with its trademark line, linking to the listing.",
+      "**Do** say right and wrong in words or stamps as well as colour.",
+      "**Do** keep fonts and every asset self-hosted; no third-party request."
+    ],
+    "donts": [
+      "**Don't** round a card, chip, button or sheet; only real round objects are round.",
+      "**Don't** blur a shadow or add glow.",
+      "**Don't** use Courier Prime on anything tapped, or Big Shoulders for running text.",
+      "**Don't** use pure white paper.",
+      "**Don't** show a Google Play badge, a Play link or a link to the web test build before the listing is live.",
+      "**Don't** invent reviews, ratings, download counts, press quotes or awards to fill a slot.",
+      "**Don't** imitate a real postal service's or country's branding on stamps, postmarks or the passport."
+    ]
+  }
+}

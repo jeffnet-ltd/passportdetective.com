@@ -1,0 +1,7 @@
+# Design-process scratch (kept local)
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/config.local.json
+.DS_Store
+Thumbs.db
