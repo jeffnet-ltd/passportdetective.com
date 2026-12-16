@@ -328,12 +328,20 @@ a:hover { text-decoration-color: currentColor; }
 .airmail-grid { display: grid; gap: 2rem; align-items: start; }
 @media (min-width: 56rem) { .airmail-grid { grid-template-columns: 1.3fr 1fr; } }
 .airmail h2 { margin-top: 0.4rem; font-size: clamp(2.6rem, 7vw, 4.6rem); }
+.airmail h2 + .lede { margin-top: 0.9rem; }
 .rounds { list-style: none; counter-reset: r; display: grid; gap: 0.7rem; margin-top: 1.5rem; }
 .rounds li { counter-increment: r; display: grid; grid-template-columns: 2.4rem 1fr; gap: 0.8rem; align-items: baseline; border-bottom: 1px dashed var(--rule); padding-bottom: 0.7rem; }
 .rounds li::before { content: counter(r); font: 800 1.9rem/1 var(--stamp); color: var(--ultra); }
 .postmark-col { display: grid; justify-items: center; gap: 1.3rem; }
 .postmark { width: min(15rem, 70vw); color: var(--ink); rotate: -8deg; }
 .free { color: var(--good); font-size: 1.8rem; rotate: 5deg; }
+/* The weekly post: a manila parcel with a customs label naming the week's theme. */
+.parcel { margin-top: 2rem; background: var(--slip); box-shadow: 0 0 0 6px var(--manila), var(--shadow-m); padding: 1.1rem 1.3rem 1.2rem; rotate: 0.5deg; max-width: 34rem; }
+.parcel h3 { font-size: clamp(1.7rem, 4.6vw, 2.2rem); margin-top: 0.7rem; }
+.parcel p:last-child { margin-top: 0.4rem; color: var(--muted); }
+.contents { display: inline-flex; border: 1.5px solid var(--good); color: var(--good); font: 700 0.8rem/1 var(--type); text-transform: uppercase; }
+.contents b { background: var(--good); color: var(--slip); padding: 0.3rem 0.45rem; font-size: 0.7rem; letter-spacing: 0.04em; display: flex; align-items: center; }
+.contents span { padding: 0.3rem 0.55rem; }
 
 /* Places and Flags: railway tickets and luggage tags. */
 .modes { display: grid; gap: 2.8rem; align-items: start; }
