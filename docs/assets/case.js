@@ -5,35 +5,35 @@
   const STEPS = [10, 8, 6, 4, 3, 2, 1];
   const START_OPEN = 3;
   const MAX_GUESSES = 6;
-  const ANSWER = 'JPN';
+  const ANSWER = 'MAR';
 
   /** Hardest first, as the game deals them. */
   const EXHIBITS = [
-    { src: 'compass', kind: 'Weather desk', alt: 'A weather desk forecast: north of the equator, east of Greenwich. Climate: warm.' },
-    { src: 'clock', kind: 'Telegram', alt: 'A telegram: suspect last seen, clocks 9 hours ahead of GMT.' },
-    { src: 'crate', kind: 'Shipping crate', alt: 'A crate stamped Fragile, this way up: GIAPPONE. The label is written in Italian.' },
-    { src: 'currency', kind: 'Banknote', alt: 'A 50 yen banknote.' },
-    { src: 'dial', kind: 'Trunk call', alt: 'A trunk call abroad: +81, scribbled next to the phone.' },
-    { src: 'capital', kind: 'Rail and air ticket', alt: "A rail and air ticket to Tokyo, found in the suspect's coat pocket." },
-    { src: 'tld', kind: 'Luggage tag', alt: 'A luggage tag: if found, email lost-property@airport.jp.' },
+    { src: 'compass', kind: 'Weather desk', alt: 'A weather desk forecast: north of the equator, west of Greenwich. Climate: warm.' },
+    { src: 'clock', kind: 'Telegram', alt: 'A telegram: suspect last seen, clocks 1 hour ahead of GMT.' },
+    { src: 'currency', kind: 'Banknote', alt: 'A 1000 dirham banknote.' },
+    { src: 'script', kind: 'Envelope', alt: 'An airmail envelope, addressed in Tifinagh, the Berber script.' },
+    { src: 'dial', kind: 'Trunk call', alt: 'A trunk call abroad: +212, scribbled next to the phone.' },
+    { src: 'tld', kind: 'Luggage tag', alt: 'A luggage tag: if found, email lost-property@airport.ma.' },
     { src: 'silhouette', kind: 'Outline', alt: 'The outline of the country, cut from an atlas. Not to scale.' },
+    { src: 'flag', kind: 'Flag', alt: 'A flag: a green five-pointed star outlined on red.' },
   ];
 
   /** Map points (engraved atlas, 1000 wide), how close each is, and the distance from the answer. */
   const SUSPECTS = [
-    { code: 'ITA', name: 'Italy', x: 531.4, y: 115.9, near: 'far', km: 9700 },
-    { code: 'CHN', name: 'China', x: 772, y: 135.3, near: 'subregion', km: 3100 },
-    { code: 'KOR', name: 'South Korea', x: 836.5, y: 136.2, near: 'subregion', km: 900 },
-    { code: 'JPN', name: 'Japan', x: 860.9, y: 132.5 },
-    { code: 'PHL', name: 'Philippines', x: 843.4, y: 216.9, near: 'region', km: 3100 },
-    { code: 'VNM', name: 'Vietnam', x: 795.1, y: 201.2, near: 'region', km: 3900 },
+    { code: 'ESP', name: 'Spain', x: 489.6, y: 124.5, near: 'neighbour', km: 900 },
+    { code: 'FRA', name: 'France', x: 505, y: 105.2, near: 'far', km: 1700 },
+    { code: 'MAR', name: 'Morocco', x: 486.6, y: 150.6 },
+    { code: 'DZA', name: 'Algeria', x: 508.1, y: 163.7, near: 'neighbour', km: 900 },
+    { code: 'TUN', name: 'Tunisia', x: 523.9, y: 144.1, near: 'subregion', km: 1300 },
+    { code: 'MRT', name: 'Mauritania', x: 466.9, y: 189.9, near: 'region', km: 1500 },
   ];
   const NEAR_LABEL = { neighbour: 'Neighbour!', subregion: 'Same region', region: 'Same continent', far: 'Far away' };
   const PIN = { near: '#d63a2f', mid: '#e8901f', far: '#2f6fd0' };
   const pinColour = (near) => (near === 'neighbour' ? PIN.near : near === 'far' ? PIN.far : PIN.mid);
   /** What the map frames before the solve, and the answer after it. */
-  const START_BOX = { x: 500, y: 86, w: 400, h: 160 };
-  const ANSWER_BOX = { x: 790, y: 84, w: 140, h: 100 };
+  const START_BOX = { x: 380, y: 76, w: 300, h: 130 };
+  const ANSWER_BOX = { x: 405, y: 112, w: 140, h: 100 };
 
   const $ = (id) => document.getElementById(id);
   const board = $('board');
@@ -318,7 +318,7 @@
     document.querySelector('.dock').classList.add('done');
     render();
     slam('Solved', { good: true, small: `${exhibits} EXHIBITS · ${guesses} ${guesses === 1 ? 'GUESS' : 'GUESSES'}`, hold: 0 });
-    setStatus(`<strong>Japan.</strong> Solved with ${exhibits} exhibits in ${guesses} ${guesses === 1 ? 'guess' : 'guesses'}.`);
+    setStatus(`<strong>Morocco.</strong> Solved with ${exhibits} exhibits in ${guesses} ${guesses === 1 ? 'guess' : 'guesses'}.`);
     const shape = $('answer-shape');
     shape.setAttribute('fill-opacity', '0.9');
     shape.setAttribute('stroke-width', '0.8');
@@ -327,7 +327,7 @@
     $('verdict-text').innerHTML =
       score >= 8
         ? `Cracked for ${score}: that's a <strong>gold seal</strong> in your passport. That was one country. The game has 211 countries and territories, dealt from fresh evidence every time.`
-        : `Japan is stamped in your passport. Crack a case for 8 points or more and it gets a <strong>gold seal</strong>. That was one country; the game has 211 countries and territories.`;
+        : `Morocco is stamped in your passport. Crack a case for 8 points or more and it gets a <strong>gold seal</strong>. That was one country; the game has 211 countries and territories.`;
     setTimeout(() => {
       const c = $('closed');
       c.classList.add('open');

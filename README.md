@@ -6,7 +6,7 @@ Plain static HTML, CSS and a little JavaScript: no build step. GitHub Pages serv
 
 | Page | File |
 |---|---|
-| Home, with a playable case (Japan) | `docs/index.html`, `docs/assets/case.js` |
+| Home, with a playable case (Morocco) | `docs/index.html`, `docs/assets/case.js` |
 | Privacy policy (needed for the Google Play listing) | `docs/privacy.html` |
 | Support | `docs/support.html` |
 | Press kit | `docs/press.html`, files in `docs/assets/press/` |

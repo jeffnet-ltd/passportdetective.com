@@ -49,7 +49,7 @@ World Wise is not a quiz app. Each country is a case: you name it from evidence 
 ## Evidence on Hand
 
 - Real phone screenshots (1170×2532): World Wise repo ads/public/capture/*.png (home, detective, passport, higher, capitals, chain, focus, odd-reveal…).
-- Exhibit card captures (1280×800) for 24 evidence kinds, and the Japan postcard (1400×900), same folder.
+- Exhibit card captures (1280×800) for 24 evidence kinds, and the case postcard (1400×900), same folder. The demo plays Morocco; the ad plays Peru, so the two never give each other away.
 - Video ad: ads/out/world-wise-30s-en-GB.mp4 and -15s (its end card carries the Play badge; its music is the Pixabay advert track, fine inside a video, never as a separate file).
 - Logo: World Wise repo public/logo.svg; flags from flag-icons (MIT).
 - No reviews, ratings, download counts, press quotes or awards exist: never invent any.

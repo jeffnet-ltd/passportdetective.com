@@ -155,7 +155,7 @@ The site is not a brand built for the web; it is the World Wise game's Airmail i
 
 Every surface is a paper object on a desk: a deep blotter-blue desk for the moments that sell (the playable case, the passport band, the page heads), the pale airmail paper desk for the explaining sections, and on top of them sheets, slips, folders, tickets, tags, envelopes and stamps, cut square and lit by one lamp top left. Density is generous on the paper desk and tight on the case board, where eight exhibits, the map and six suspects share one folder.
 
-The page opens on a real case, not a hero. Proof is only real game material (real screens in phones, the real Japan exhibits, the real postcard); nothing is invented to look busy.
+The page opens on a real case, not a hero. Proof is only real game material (real screens in phones, the real Morocco exhibits, the real postcard); nothing is invented to look busy.
 
 **Key Characteristics:**
 - Two desks: blotter blue (persuade, play) and airmail paper (explain, read).
@@ -301,7 +301,7 @@ Privacy, support, press and 404 share a blotter page head (nav, display H1, mist
 Header on the blotter: the airmail-letter mark at 3rem and "World Wise" in stamp lettering, then Atkinson 700 links, an underline-free row whose hover and current item get a 2px postal-bright underline; on phones only Press and Support remain. Footer: blotter-deep, airmail-stripe top edge, slip links, typed copyright line naming JeffNet Ltd.
 
 ### Motion and sound
-All motion uses `cubic-bezier(0.16, 1, 0.3, 1)` except the stamp's spring (`cubic-bezier(0.2, 1.6, 0.4, 1)`). The solve flies the map to Japan (1.1s, cubic ease-out) with the answer tinted gold, then the postcard drops onto the desk (40px, 6deg, 0.7s) at 1.3s. Sounds are the game's desk sounds synthesised with Web Audio, started only by a tap: pencil tap (suspect), paper slide (new exhibit, postcard), stamp thump (NOT), thump plus counter bell (SOLVED); a wrong guess also vibrates where supported. *Reduce motion* cuts animation and the map flight to instant, and scrolls without smoothing.
+All motion uses `cubic-bezier(0.16, 1, 0.3, 1)` except the stamp's spring (`cubic-bezier(0.2, 1.6, 0.4, 1)`). The solve flies the map to Morocco (1.1s, cubic ease-out) with the answer tinted gold, then the postcard drops onto the desk (40px, 6deg, 0.7s) at 1.3s. Sounds are the game's desk sounds synthesised with Web Audio, started only by a tap: pencil tap (suspect), paper slide (new exhibit, postcard), stamp thump (NOT), thump plus counter bell (SOLVED); a wrong guess also vibrates where supported. *Reduce motion* cuts animation and the map flight to instant, and scrolls without smoothing.
 
 ## Do's and Don'ts
 
