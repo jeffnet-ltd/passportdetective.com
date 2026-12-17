@@ -326,8 +326,8 @@
     $('verdict-title').textContent = `+${score} ${score === 1 ? 'point' : 'points'}. Case closed.`;
     $('verdict-text').innerHTML =
       score >= 8
-        ? `Cracked for ${score}: that's a <strong>gold seal</strong> in your passport. That was one country. The game has 195, dealt from fresh evidence every time.`
-        : `Japan is stamped in your passport. Crack a case for 8 points or more and it gets a <strong>gold seal</strong>. That was one country; the game has 195.`;
+        ? `Cracked for ${score}: that's a <strong>gold seal</strong> in your passport. That was one country. The game has 211 countries and territories, dealt from fresh evidence every time.`
+        : `Japan is stamped in your passport. Crack a case for 8 points or more and it gets a <strong>gold seal</strong>. That was one country; the game has 211 countries and territories.`;
     setTimeout(() => {
       const c = $('closed');
       c.classList.add('open');

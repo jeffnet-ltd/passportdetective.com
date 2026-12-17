@@ -26,7 +26,7 @@ World Wise is not a quiz app. Each country is a case: you name it from evidence 
 
 ## Operating Context
 
-- The game: Country Detective (8 exhibits per case, map-tap guessing, 10 points down to 1), Today's post (daily, 3 rounds, /30), Places (Capitals, Higher or Lower, Odd One Out, Border Chain), Flags (Flag Focus, Flag Five, Flag Rush, Expert Flags, Flag Match). 195 countries plus a few territories, all open from day one. Ranks from Tourist to World Wise.
+- The game: Country Detective (8 exhibits per case, map-tap guessing, 10 points down to 1), Today's post (daily, 3 rounds, /30), Places (Capitals, Higher or Lower, Odd One Out, Border Chain), Flags (Flag Focus, Flag Five, Flag Rush, Expert Flags, Flag Match). 211 places: the 195 countries, plus Kosovo, Taiwan and 14 territories, all counted the same and open from day one. Ranks from Tourist to World Wise.
 - Progress lives on the phone. No account, no backend.
 - Ads: AdMob rewarded ads at loss moments plus capped interstitials in endless modes, never banners, never in the Daily; a one-off "remove ads" purchase is planned. Consent via Google's UMP.
 - Store status: **not on Google Play yet** (no Android build so far). Until the listing exists the site says "Coming soon to Google Play" and shows no Play badge (user's choice). The web test build at jeffnet-ltd.github.io/world-wise will be taken down once the Play app is live: the site must not link to it.
