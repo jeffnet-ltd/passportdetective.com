@@ -1,5 +1,5 @@
 ---
-name: World Wise (worldwisegame.online)
+name: Passport Detective (passportdetective.com)
 description: The game's Airmail desk, laid out as a website. Geography Detective, by JeffNet Ltd.
 colors:
   blotter: "#1b3389"
@@ -145,13 +145,13 @@ components:
     width: "50rem"
 ---
 
-# Design System: World Wise (worldwisegame.online)
+# Design System: Passport Detective (passportdetective.com)
 
 ## Overview
 
 **Creative North Star: "The Detective's Desk, Open to the Public"**
 
-The site is not a brand built for the web; it is the World Wise game's Airmail identity laid flat on a page. The parent world is specified in the game repo, `D:\Projects\World Wise\docs\DESIGN.md` §8 ("Visual direction: the Airmail identity"): its five rules, palette, type, motifs, map and motion all bind here. This file records only how that world landed on the site, and the site-only parts (the playable case board, the "Coming soon" slip, the Read-mode doc sheet). When the two disagree on a shared token, the game wins and this file is updated to match.
+The site is not a brand built for the web; it is the Passport Detective game's Airmail identity laid flat on a page. The parent world is specified in the game repo, `D:\Projects\World Wise\docs\DESIGN.md` §8 ("Visual direction: the Airmail identity"): its five rules, palette, type, motifs, map and motion all bind here. This file records only how that world landed on the site, and the site-only parts (the playable case board, the "Coming soon" slip, the Read-mode doc sheet). When the two disagree on a shared token, the game wins and this file is updated to match.
 
 Every surface is a paper object on a desk: a deep blotter-blue desk for the moments that sell (the playable case, the passport band, the page heads), the pale airmail paper desk for the explaining sections, and on top of them sheets, slips, folders, tickets, tags, envelopes and stamps, cut square and lit by one lamp top left. Density is generous on the paper desk and tight on the case board, where eight exhibits, the map and six suspects share one folder.
 
@@ -292,13 +292,13 @@ Today's post sits in a Writing Sheet envelope edged with a 12px airmail stripe, 
 Real 1170x2532 screenshots sit in a navy-bezel phone (2rem corners), tilted, desk shadow, overlapped in a fan of three (two on phones); each carries a manila caption tag naming what it shows.
 
 ### Letter close
-A grained Writing Sheet tilted -0.6deg: headline, body, the slip (ink-bordered), and a stamp column with the perforated mark, a red "Par avion" stamp and a typed "To: you, wherever you are / From: World Wise".
+A grained Writing Sheet tilted -0.6deg: headline, body, the slip (ink-bordered), and a stamp column with the perforated mark, a red "Par avion" stamp and a typed "To: you, wherever you are / From: Passport Detective".
 
 ### Read-page doc sheet
 Privacy, support, press and 404 share a blotter page head (nav, display H1, mist lede) and a single grained Writing Sheet: typed meta line over a rule, stamp-face H2s, red list markers, ruled tables with typed headers, FAQ disclosures with a stamp-face +/−, a large stamp-face mail slip for the support address, press asset thumbnails on paper with slip shadows, and a typed fact sheet.
 
 ### Navigation
-Header on the blotter: the airmail-letter mark at 3rem and "World Wise" in stamp lettering, then Atkinson 700 links, an underline-free row whose hover and current item get a 2px postal-bright underline; on phones only Press and Support remain. Footer: blotter-deep, airmail-stripe top edge, slip links, typed copyright line naming JeffNet Ltd.
+Header on the blotter: the airmail-letter mark at 3rem and "Passport Detective" in stamp lettering, then Atkinson 700 links, an underline-free row whose hover and current item get a 2px postal-bright underline; on phones only Press and Support remain. Footer: blotter-deep, airmail-stripe top edge, slip links, typed copyright line naming JeffNet Ltd.
 
 ### Motion and sound
 All motion uses `cubic-bezier(0.16, 1, 0.3, 1)` except the stamp's spring (`cubic-bezier(0.2, 1.6, 0.4, 1)`). The solve flies the map to Morocco (1.1s, cubic ease-out) with the answer tinted gold, then the postcard drops onto the desk (40px, 6deg, 0.7s) at 1.3s. Sounds are the game's desk sounds synthesised with Web Audio, started only by a tap: pencil tap (suspect), paper slide (new exhibit, postcard), stamp thump (NOT), thump plus counter bell (SOLVED); a wrong guess also vibrates where supported. *Reduce motion* cuts animation and the map flight to instant, and scrolls without smoothing.

@@ -1,4 +1,4 @@
-/* World Wise: the Airmail desk, for the web.
+/* Passport Detective: the Airmail desk, for the web.
    Paper objects cut square, one light top left (flat shadows falling down-right),
    postal red only for wrong, stamped or "do this now", typewriter only for evidence. */
 
@@ -144,7 +144,11 @@ a:hover { text-decoration-color: currentColor; }
 .site-nav { margin-left: auto; display: flex; gap: 0.25rem 1.35rem; font-weight: 700; font-size: 0.98rem; }
 .site-nav a { text-decoration: none; padding: 0.35rem 0; border-bottom: 2px solid transparent; }
 .site-nav a:hover, .site-nav a[aria-current] { border-bottom-color: var(--post-bright); }
-@media (max-width: 47.99rem) { .site-nav .wide-only { display: none; } .site-nav { gap: 1rem; font-size: 0.92rem; } }
+@media (max-width: 47.99rem) {
+  .site-nav .wide-only { display: none; } .site-nav { gap: 1rem; font-size: 0.92rem; }
+  /* The name is long for a phone header: a touch smaller, on one line. */
+  .site-head .brand { gap: 0.5rem; } .site-head .brand svg { width: 2.5rem; } .site-head .brand span { font-size: 1.4rem; white-space: nowrap; }
+}
 
 /* ---------- The desk (first viewport) ---------- */
 
@@ -438,8 +442,9 @@ a:hover { text-decoration-color: currentColor; }
 .assets img { background: var(--paper); box-shadow: var(--shadow-s); }
 .assets figcaption { font: 700 0.8rem/1.3 var(--type); }
 .assets a { font-weight: 700; }
-.factsheet { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1.4rem; margin-top: 0.8rem; }
+.factsheet { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0.5rem 1.4rem; margin-top: 0.8rem; }
 .factsheet dt { font: 700 0.85rem/1.5 var(--type); color: var(--muted); }
+.factsheet dd { overflow-wrap: anywhere; } /* the email address and domain must wrap on narrow phones */
 
 /* ---------- Motion preferences ---------- */
 

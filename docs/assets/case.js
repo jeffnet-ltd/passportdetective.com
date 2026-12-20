@@ -1,4 +1,4 @@
-// Case No. 001: a real World Wise case, played on the page.
+// Case No. 001: a real Passport Detective case, played on the page.
 // Same rules as the game: 10 points, one step down (8, 6, 4, 3, 2, 1) for every
 // exhibit opened past the first three and every wrong guess; six guesses.
 (() => {

@@ -1,8 +1,8 @@
-# worldwisegame.online
+# passportdetective.com
 
-The website for **World Wise: Geography Detective**, by JeffNet Ltd.
+The website for **Passport Detective: Geography** (called World Wise until 20 Dec 2026), by JeffNet Ltd.
 
-Plain static HTML, CSS and a little JavaScript: no build step. GitHub Pages serves the `docs/` folder on the `main` branch at https://worldwisegame.online.
+Plain static HTML, CSS and a little JavaScript: no build step. GitHub Pages serves the `docs/` folder on the `main` branch at https://passportdetective.com.
 
 | Page | File |
 |---|---|
@@ -37,10 +37,10 @@ Then open http://127.0.0.1:8123/.
 
 ## Custom domain
 
-`docs/CNAME` holds `worldwisegame.online`. At the domain registrar:
+`docs/CNAME` holds `passportdetective.com`. At the domain registrar (names.co.uk):
 
 - `A` records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
 - `AAAA` records for `@`: 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153
 - `CNAME` for `www`: `jeffnet-ltd.github.io`
 
-Then in the repo's Settings › Pages: source "Deploy from a branch", `main` / `docs`, custom domain `worldwisegame.online`, and tick Enforce HTTPS once the certificate is issued.
+Then in the repo's Settings › Pages: source "Deploy from a branch", `main` / `docs`, custom domain `passportdetective.com`, and tick Enforce HTTPS once the certificate is issued.
