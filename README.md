@@ -29,7 +29,7 @@ Then open http://127.0.0.1:8123/.
 - Fonts: Big Shoulders Display, Atkinson Hyperlegible, Courier Prime (SIL OFL), self-hosted.
 - `docs/assets/img/og.png`, the icon PNGs and the press wordmark were rendered from the logo and exhibits with headless Chromium.
 
-## When the game goes live on Google Play
+## When the game went live on Google Play (done 20 Dec 2026)
 
 1. Replace each "Coming soon to Google Play" slip with Google's official badge (unmodified), linked to the listing, and add Google's trademark line to the footer.
 2. Update the fact sheet in `press.html` and the JSON-LD in `index.html`.
