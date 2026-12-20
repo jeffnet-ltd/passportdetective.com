@@ -98,18 +98,12 @@ a:hover { text-decoration-color: currentColor; }
 }
 .btn-ink:active { transform: translateY(1px); }
 
-/* "Coming soon to Google Play": a paid-postage slip, not Google's badge (that waits for the listing). */
-.soon {
-  display: inline-grid; grid-template-columns: auto 1fr; align-items: center; gap: 0.15rem 0.85rem;
-  background: var(--slip); color: var(--ink); padding: 0.7rem 1.1rem 0.75rem 0.8rem;
-  box-shadow: var(--shadow-s); position: relative;
-}
-.soon::before {
-  content: ''; grid-row: span 2; width: 2.6rem; height: 2.6rem;
-  background: var(--stripe); -webkit-mask: radial-gradient(circle at 50% 50%, #000 0 58%, transparent 59%); mask: radial-gradient(circle at 50% 50%, #000 0 58%, transparent 59%);
-}
-.soon b { font: 800 clamp(1.2rem, 5vw, 1.45rem)/0.95 var(--stamp); letter-spacing: 0.01em; }
-.soon span { font: 700 0.8rem/1.2 var(--type); color: var(--muted); }
+/* Google's own "Get it on Google Play" badge, unaltered and with its built-in clear space, and a typed line beside it. */
+.get { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 0.4rem; }
+.get a { display: block; flex: none; border-radius: 0.75rem; margin-left: -0.75rem; }
+.get a:focus-visible { outline: 3px solid var(--post); outline-offset: -0.6rem; }
+.get img { display: block; width: 12rem; height: auto; }
+.get span { font: 700 0.85rem/1.25 var(--type); opacity: 0.8; max-width: 17ch; }
 
 /* A worn rubber stamp. */
 .stamp {
@@ -178,17 +172,20 @@ a:hover { text-decoration-color: currentColor; }
 .case-sheet h1 em { font-style: normal; }
 .case-sheet .pitch { font-size: 1.12rem; max-width: 34ch; }
 .case-sheet .how { margin-top: 0.85rem; font: 400 0.95rem/1.45 var(--type); color: var(--muted); max-width: 38ch; }
-.case-sheet .soon { margin-top: 1.3rem; box-shadow: none; border: 2px solid var(--ink); }
+.case-sheet .get { margin-top: 0.6rem; }
 @media (max-width: 63.99rem) {
   .case-sheet { rotate: -0.6deg; padding: 1rem 1.1rem 1.1rem; }
   .case-sheet h1 { margin: 0.5rem 0 0.45rem; font-size: clamp(2.5rem, 10.5vw, 4rem); }
   .case-sheet .pitch { font-size: 1rem; line-height: 1.45; }
   .board-head .status { font-size: 0.78rem; }
   .clip { top: -0.9rem; }
-  .case-sheet .how, .case-sheet .soon-wrap, .case-sheet .file-line { display: none; }
+  .case-sheet .how, .case-sheet .get-wrap, .case-sheet .file-line { display: none; }
 }
-.soon-mobile { display: flex; justify-content: center; margin-top: 1.6rem; }
-@media (min-width: 64rem) { .soon-mobile { display: none; } }
+.get-mobile { display: flex; justify-content: center; margin-top: 1rem; }
+.get-mobile .get { flex-direction: column; text-align: center; }
+.get-mobile .get a { margin-left: 0; }
+.get-mobile .get span { max-width: none; margin-top: -0.35rem; }
+@media (min-width: 64rem) { .get-mobile { display: none; } }
 
 /* ---------- The case board ---------- */
 
@@ -296,7 +293,7 @@ a:hover { text-decoration-color: currentColor; }
 @keyframes post { from { transform: translateY(40px) rotate(6deg); opacity: 0; } }
 .closed .verdict { color: var(--slip); }
 .closed .verdict h2 { font-size: clamp(2.4rem, 6vw, 3.6rem); }
-.closed .verdict p:not(.soon) { margin-top: 0.6rem; color: var(--mist); max-width: 36ch; }
+.closed .verdict p:not(.get) { margin-top: 0.6rem; color: var(--mist); max-width: 36ch; }
 .closed .verdict p strong { color: var(--slip); }
 .closed .verdict .row { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.1rem; align-items: center; }
 .closed .btn-ink { color: var(--slip); }
@@ -392,7 +389,7 @@ a:hover { text-decoration-color: currentColor; }
 .letter .to { font: 700 0.95rem/1.5 var(--type); color: var(--muted); }
 .letter h2 { font-size: clamp(2.8rem, 8vw, 5.2rem); margin-top: 0.7rem; }
 .letter p { margin-top: 0.9rem; font-size: 1.12rem; max-width: 40ch; }
-.letter .soon { margin-top: 1.5rem; border: 2px solid var(--ink); box-shadow: none; }
+.letter .get { margin-top: 1rem; }
 .letter .stamp-col { display: grid; justify-items: end; align-content: start; gap: 1.2rem; }
 .letter .to { text-align: right; border-top: 1px solid var(--rule); padding-top: 0.6rem; }
 @media (max-width: 51.99rem) { .letter .stamp-col { justify-items: start; grid-template-columns: auto 1fr; align-items: center; } .letter .to { text-align: left; grid-column: 1 / -1; } }
